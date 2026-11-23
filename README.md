@@ -132,4 +132,4 @@ AI document cards after that.
 
 ---
 
-Made with the exhaustion of my B.Tech course.
+Made with the exhaustion of my B.Tech course. Not for redistribution.
